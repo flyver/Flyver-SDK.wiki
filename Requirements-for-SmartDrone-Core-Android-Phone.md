@@ -5,7 +5,7 @@ Supported and tested models:
 
 Requirements:
 * Sensors: 
-  * compulsory: accelerometer, gyroscope, compass
+  * accelerometer, gyroscope, compass
   * recommended: barometer
 * GPS, Wifi, 3G
 * Min Android 4.2
