@@ -5,11 +5,10 @@ It is implemented as a constantly running background service and is not intended
 
 It provides JSON based communication which allows to control the drone and the attached devices.
 Every JSON must have a field named "key" with the respective value for the command associated with it.
-Example JSON: **{"action":"increase","key":"throttle","value":1.0}**, which is used to send a command to increase the throttle by 1(in this context 1 means 1%).
 
 So how can you use it in your application.
 
-First you need to establish a ServiceConnection
+### First you need to establish a ServiceConnection
 
         final Intent intent = new Intent(getApplicationContext(), Server.class);
         ServiceConnection connection = new ServiceConnection() {
@@ -38,3 +37,20 @@ and then open the input/output streams
 
 Now the server and client applications are open for communication.
 
+Now you can send a command to the server, and respectively the drone
+
+        String json = "{\"action\":\"increase\",\"key\":\"throttle\",\"value\":1.0}\n";
+        streamToServer.println(json);
+        streamToServer.flush();
+
+This sends a message to the drone, that it's throttle should be increased by 1, which in this context means 1%.
+
+Also on the server side, a custom callback associated with the value paired with "key" may be defined, so it would be executed when such JSON is received. The callback must be an object implementing the ServerCallback interface from the Server class and must be registered via the static method Server.RegisterCallback(String key, ServerCallback callback). The callback receives the JSON associated with it as a parameter. 
+
+            ServerCallback onThrottleReceived = new ServerCallback() {
+                @Override
+                public void run(String json) {
+                    Log.e(TAG, "Throttle command received " + json);
+                }
+            };
+            Server.registerCallback("throttle", onThrottleReceived);
