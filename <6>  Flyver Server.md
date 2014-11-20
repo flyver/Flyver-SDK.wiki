@@ -59,3 +59,12 @@ Also on the server side, a custom callback associated with the value paired with
             Server.registerCallback("throttle", onThrottleReceived);
 
 The Server.sendMsgToClient(String msg) method could be used in the callbacks to send custom messages to the client application.
+
+            ServerCallback onThrottleReceived = new ServerCallback() {
+                @Override
+                public void run(String json) {
+                    Log.e(TAG, "Throttle command received " + json);
+                    Server.sendMsgToClient("JSON received");
+                }
+            };
+            Server.registerCallback("throttle", onThrottleReceived);
