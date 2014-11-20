@@ -43,7 +43,7 @@ Now you can send a command to the server, and respectively the drone
         streamToServer.println(json);
         streamToServer.flush();
 
-This sends a message to the drone, that it's throttle should be increased by 1, which in this context means 1%.
+This sends a message to the drone, that it's throttle should be increased by 1, which in this context means 1%. Google GSON library should be used for easier interaction with JSON messages.
 
 Also on the server side, a custom callback associated with the value paired with "key" may be defined, so it would be executed when such JSON is received. The callback must be an object implementing the ServerCallback interface from the Server class and must be registered via the static method Server.RegisterCallback(String key, ServerCallback callback). The callback receives the JSON associated with it as a parameter. 
 
