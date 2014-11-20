@@ -28,9 +28,13 @@ First you need to establish a ServiceConnection
 The LocalBinder interface may be used to request a server instance, so that you can modify it on demand via dependency injection.
 
 After the service is started, a client application could connect to it via raw Socket
+
             Socket connection = new Socket(MainControl.getServerIP(), 51342);
+
 and then open the input/output streams
+
             BufferedReader input = new BufferedReader(new InputStreamReader(connection.getInputStream()));
             PrintWriter output = new PrintWriter(connection.getOutputStream(), true);
+
 Now the server and client applications are open for communication.
 
