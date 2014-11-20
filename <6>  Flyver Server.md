@@ -1,4 +1,4 @@
-### **Flyver Server**
+#**Flyver Server**
 
 Flyver server is a module, that allows connectivity between the SmartDrone and some different application.
 It is implemented as a constantly running background service and is not intended for any different use, hence it should be instantiated only once, via intent.
