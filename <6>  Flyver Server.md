@@ -41,8 +41,8 @@ and then open the input/output streams
 Now you can send a command to the server, and respectively the drone
 
         String json = "{\"action\":\"increase\",\"key\":\"throttle\",\"value\":1.0}\n";
-        streamToServer.println(json);
-        streamToServer.flush();
+        output.println(json);
+        output.flush();
 
 This sends a message to the drone, that it's throttle should be increased by 1, which in this context means 1%. Google GSON library should be used for easier interaction with JSON messages.
 
