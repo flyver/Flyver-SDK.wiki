@@ -1,1 +1,1 @@
-Troubleshooting
+* **My smartphone does not connect to the IOIO Board**
