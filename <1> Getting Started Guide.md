@@ -11,6 +11,7 @@ Our first release and stable version is Flyver Alpha.
 **Flyver Alpha** contains the basic elements for getting your quadcopter in the air and controlling it via RC application. 
 You could also use all the available hardware in a standard Android phone to enhance the quadcopter's capabilities and create meaningful applications. Check Flyver Alpha Applications Examples.
 
+## Github
 Our Github contains two independent repos.
 Flyver SDK contains all the libraries and modules used in Flyver. 
 Flyver Apps contains full applications made with Flyver SDK
