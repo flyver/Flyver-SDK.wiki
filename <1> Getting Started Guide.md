@@ -1,12 +1,12 @@
 Flyver is an open-source software development kit for drones.    
-Our aim is to make high level, hardware independent layer for programming drones. With Flyver you could create core applications*,services and RC Apps* for drones.    
+Our aim is to make high level, hardware independent layer for programming drones. With Flyver you could create _core applications*_, services and _RC Apps*_ for drones.    
 
-**Flyver Beta** /SmartDrone/ is a system based on Android and running on a smartphone. The smartphone is replacing the standard autopilot (controller) found in drones and therefore the SmartDrone is born. 
-
-The reasoning behind Android as OS and the smartphone as a controller could be found in the FAQ.
+# Flyver Beta
+**Flyver Beta** /SmartDrone/ is a system based on Android and running on a smartphone. The smartphone is replacing the standard autopilot (controller) found in drones and therefore the SmartDrone is born. The reasoning behind Android as OS and the smartphone as a controller could be found in the FAQ.
 
 Unlike some popular autopilots which market their remote control APIs as SDK, Flyver will give full freedom for the developer with the ability to create on-board applications, cloud services and remote control interfaces. 
 
+# Flyver Alpha
 Our first release and stable version is Flyver Alpha.     
 **Flyver Alpha** contains the basic elements for getting your quadcopter in the air and controlling it via RC application. 
 You could also use all the available hardware in a standard Android phone to enhance the quadcopter's capabilities and create meaningful applications. Check Flyver Alpha Applications Examples.
