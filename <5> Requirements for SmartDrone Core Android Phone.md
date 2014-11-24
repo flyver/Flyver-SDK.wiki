@@ -6,6 +6,7 @@ Supported and tested models:
 Requirements:
 * Sensors: 
   * accelerometer, gyroscope, compass
+    * Recommended MPU-6050 - InvenSense or better
   * recommended: barometer
 * GPS, Wifi, 3G
 * Min Android 4.2
