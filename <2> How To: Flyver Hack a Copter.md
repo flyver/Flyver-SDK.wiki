@@ -6,6 +6,8 @@ _Flyver currently works only with quads!_
 
 The radio controlled copters have a common base. We decided to benefit from that and create an easily hackable solution for building a software independent layer with SDK - [Flyver SDK](http://flyver.co). 
 
+This is a walkthrough to get you started with hacking your copter and start using Flyver with it. 
+
 **All ready to fly copters have:**
 * Frame
 * Brushless DC motors
@@ -41,6 +43,10 @@ From this standard setup we should remove the components we don't need. Those ar
 * GPS
 
 ## Start hacking:
+Full connection schematics:
+
+![Schematics](https://github.com/flyver/Flyver-SDK/blob/master/hardware/connections.jpg)
+
 1.**Open your copter and expose the motors and the motor drivers (ESCs)**
 
 * Remove all the components we don't need (if they are available):
@@ -83,11 +89,11 @@ _The 5-15 volts are available at variety of places in your copter. On some model
 5.**Organize your cables and close back the frame**
  * Connect a 5 volts lead to the Vin pin of the IOIO Board
 
-6.**Start your Flyver Android App**
+6.**Start your Hello Flyver App*
 
-7.**Start your controlling interface**
+7.**Start your Flyver RC App**
 * This is the remote control of your copter.
 
 8.**Plug the battery in**
 
-9.**Start playing with tour SmartDrone**
+9.**Start playing with your SmartDrone**
