@@ -13,11 +13,9 @@ You could also use all the available hardware in a standard Android phone to enh
 ### Github
 Our Github contains two independent repos. 
 * Flyver SDK contains all the libraries and modules used in Flyver. 
-* Flyver Apps contains full applications made with Flyver SDK
-* * Core Apps*
-* * RC Apps*
+* Flyver Apps contains full applications made with Flyver SDK (_Core Apps_* and _RC Apps_*)
 
-We would strongly recommend setting up and trying Flyver with the Hello Flyver and Flyver RC apps before building your applications from zero.
+We would strongly recommend setting up and trying Flyver with the **Hello Flyver** and **Flyver RC** apps before building your applications from zero.
 
 If you want to start flying with Flyver you will need the following hardware. 
 _Note that you could still play around with Flyver even without a drone but rather run the application only on your smartphone._
