@@ -24,7 +24,7 @@ _Note that you could still play around with Flyver SDK even without a drone, but
 ### Hardware:
 * Quadcopter ARF Kit*
   Options:
-  1.   * Buy our devkit with DJI Flywheel F330/F450 ARF from our partners at Basecamp - **Soon**
+1.Buy our devkit with DJI Flywheel F330/F450 ARF from our partners at Basecamp - **Soon**
   * Hack drone you have already
   * Build it with another ARF kit
   * Build it from scratch.
