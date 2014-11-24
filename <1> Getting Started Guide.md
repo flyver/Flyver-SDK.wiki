@@ -1,12 +1,12 @@
 Flyver is an open-source software development kit for drones.    
 Our aim is to make high level, hardware independent layer for programming drones. With Flyver you could create _core applications*_, services and _RC Apps*_ for drones.    
 
-# Flyver Beta
+## Flyver Beta
 **Flyver Beta** /SmartDrone/ is a system based on Android and running on a smartphone. The smartphone is replacing the standard autopilot (controller) found in drones and therefore the SmartDrone is born. The reasoning behind Android as OS and the smartphone as a controller could be found in the FAQ.
 
 Unlike some popular autopilots which market their remote control APIs as SDK, Flyver will give full freedom for the developer with the ability to create on-board applications, cloud services and remote control interfaces. 
 
-# Flyver Alpha
+## Flyver Alpha
 Our first release and stable version is Flyver Alpha.     
 **Flyver Alpha** contains the basic elements for getting your quadcopter in the air and controlling it via RC application. 
 You could also use all the available hardware in a standard Android phone to enhance the quadcopter's capabilities and create meaningful applications. Check Flyver Alpha Applications Examples.
@@ -22,7 +22,7 @@ We would strongly recommend setting up and trying Flyver with the Hello Flyver a
 If you want to start flying with Flyver you will need the following hardware. 
 _Note that you could still play around with Flyver even without a drone but rather run the application only on your smartphone._
 
-### Hardware:
+## Hardware:
 * Quadcopter ARF Kit*
   Options:
   * Buy our devkit with DJI Flywheel F330 ARF
@@ -44,10 +44,10 @@ _Note that you could still play around with Flyver even without a drone but rath
 
 To build the applications you will also need the following software.
 
-### Software:
+## Software:
 * [Android Studio](https://developer.android.com/sdk/installing/studio.html)
 
-### Procedure:
+## Procedure:
 1. Assemble the quadcopter
 2. Connect the IOIO OTG Board - Schematics here!
 3. Install Hello Flyver application on the Android smartphone
@@ -64,7 +64,7 @@ To build the applications you will also need the following software.
 
 /Detailed procedure will be available./
 
-### Vocabulary: 
+## Vocabulary: 
 * **Core Apps** - Flyver applications running on the drone itself. This is a unique concept which will allow you to write autonomous application without the need of ground control station, telemetry. Think locally executed orientation, computer vision, cloud services. 
 * **RC Apps** - The remote control applications are executed out of the drone. Think different interfaces to interact with your drone.  
 * **ARF Kit** - Almost ready to fly, includes frame, motors,ESCs, power supply board. 
