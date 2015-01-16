@@ -44,9 +44,6 @@ The message queue can serve producers/consumers that are running on devices othe
 
     var HOST = ''; //your device IP
     var PORT = 51423;
-    var timeout = 0;
-    var watcher;
-    var interval;
 
     var client = new net.Socket();
     client.connect(PORT, HOST, function() {
