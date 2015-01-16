@@ -5,10 +5,10 @@ Flyver SDK provides message queue for interprocess communication. Through it eve
 
 # Producers
 To register to the message queue as a producer, your component should subclass the abstract class FlyverMQProducer, and call the super() constructor with the topic, to which it wishes to publish messages
-`public class MyProducer extends FlyverMQProducer {
+public class MyProducer extends FlyverMQProducer {
     MyProducer() {
        super("mytopic");
-}`
+}
 after that, it should register to the Message queue with the register(boolean replaceExisting) method, provided by the superclass.
 
 New messages are added to the queue via the addMessage(FlyverMQMessage message) method, also provided by the superclass
