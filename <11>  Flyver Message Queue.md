@@ -40,25 +40,25 @@ This callback is called when the consumer is unregistered from the Message Queue
 # Connecting outside components to the message queue
 The message queue can serve producers/consumers that are running on devices other than the phone, or another phones as well. To do so, you must open a socket, and send JSON-formatted message with your intent. Simple node.js example
 
-var net = require('net');
+    var net = require('net');
 
-var HOST = ''; //your device IP
-var PORT = 51423;
-var timeout = 0;
-var watcher;
-var interval;
+    var HOST = ''; //your device IP
+    var PORT = 51423;
+    var timeout = 0;
+    var watcher;
+    var interval;
 
-var client = new net.Socket();
-client.connect(PORT, HOST, function() {
+    var client = new net.Socket();
+    client.connect(PORT, HOST, function() {
 
-    console.log('CONNECTED TO: ' + HOST + ':' + PORT);
-    client.setNoDelay(true);
-    client.write('{"key":"mq","value":"consumer","action":"sensors.raw"}\n');
+        console.log('CONNECTED TO: ' + HOST + ':' + PORT);
+        client.setNoDelay(true);
+        client.write('{"key":"mq","value":"consumer","action":"sensors.raw"}\n');
 
-});
+    });
 
-client.on('data', function(data) {
-    console.log(data.toString());
-});
+    client.on('data', function(data) {
+        console.log(data.toString());
+    });
 
 This registers the node.js application as a consumer for the sensors.raw topic, and messages published to it are received in the client.on method.
