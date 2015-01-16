@@ -64,7 +64,8 @@ This registers the node.js application as a consumer for the sensors.raw topic, 
 FlyverMQMessage class is a container for the messages. It defines fields for topic, creation time, priority, message id, ttl and data.
 It should be constructed via a builder
 
-            FlyverMQMessage message = new FlyverMQMessage.MessageBuilder().setCreationTime(System.nanoTime()).
+            FlyverMQMessage message = new FlyverMQMessage.MessageBuilder().
+                    setCreationTime(System.nanoTime()).
                     setMessageId(13532).
                     setTopic(TOPIC).
                     setPriority((short) 1).
