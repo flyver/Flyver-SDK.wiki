@@ -25,3 +25,14 @@ Providers should implement pause functionallity to halt sending events to the qu
 This callback is called when a pause is requested for the current provider
 ### onResume() 
 This callback is called to resume an already paused provider
+
+# Consumers
+Every class implementing the FlyverMQConsumer interface can register to a topic, and be notified for new messages received on it. 
+
+    FlyverMQ.getInstance().registerConsumer(FlyverMQConsumer consumer, String topic)
+
+## Callbacks
+### onDataReceived(SimpleMQMessage message) 
+This callback is called every time a new message is received on the topic, that the consumer is registered to.
+### unregistered
+This callback is called when the consumer is unregistered from the Message Queue
