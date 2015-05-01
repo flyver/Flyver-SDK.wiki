@@ -50,7 +50,7 @@ The message queue can serve producers/consumers that are running on devices othe
 
         console.log('CONNECTED TO: ' + HOST + ':' + PORT);
         client.setNoDelay(true);
-        client.write('{"key":"mq","value":"consumer","action":"sensors.raw"}\n');
+        client.write('{"key":"mq","value1":"consumer","value2":"sensors.raw"}\n');
 
     });
 
